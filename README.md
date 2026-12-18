@@ -95,7 +95,7 @@ Then open: **http://127.0.0.1:8000/docs** — interactive Swagger UI.
      "username": "farmer1",
      "email": "farmer1@example.com",
      "password": "secret123",
-     "full_name": "Ravi Kumar"
+     "full_name": "Srinath"
    }
    ```
 
